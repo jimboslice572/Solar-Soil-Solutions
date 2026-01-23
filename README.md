@@ -13,3 +13,8 @@ Copy and paste the following lines in the .txt file as shown:
 #undef analogRead  
 #undef analogWrite  
 #undef touchRead  
+
+
+Follow this Wiki on setting up the pH sensor:  
+https://wiki.dfrobot.com/PH_meter_SKU__SEN0161_  
+
